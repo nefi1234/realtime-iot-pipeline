@@ -1,0 +1,2 @@
+kafka-python==2.2.15
+influxdb-client==1.49.0
